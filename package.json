@@ -1,0 +1,13 @@
+{
+  "name": "dog-breeds-api",
+  "version": "1.0.0",
+  "description": "A small Node.js API for browsing Dog API breeds.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
